@@ -18,7 +18,7 @@ return [
     'designation' => 'Full Stack Developer',
 
     'hero' => [
-        'headline' => 'Full-stack developer, focused on Laravel backends.',
+        'headline' => 'Full-Stack Developer.',
         'intro'    => 'I design APIs, queue workers, payment integrations and database schemas for production web applications, and build the interface on top when a project needs one.',
         'current'  => 'Lead developer on a live academic ERP at EBSSL. Before that, two years on an insurance and healthcare platform at DNS Software.',
     ],
